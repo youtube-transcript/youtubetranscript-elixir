@@ -1,0 +1,26 @@
+name: Release
+
+# Push a tag such as v0.1.0 to publish to Hex. The tag must match the version in mix.exs.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: erlef/setup-beam@v1.24.1
+        with:
+          elixir-version: "1.20"
+          otp-version: "29"
+      - run: mix deps.get
+      - name: Tag matches package version
+        run: test "${GITHUB_REF_NAME#v}" = "$(sed -n 's/^  @version "\(.*\)"$/\1/p' mix.exs)"
+      - run: mix test
+      - run: mix hex.publish --yes
+        env:
+          HEX_API_KEY: ${{ secrets.HEX_API_KEY }}
