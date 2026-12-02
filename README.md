@@ -1,6 +1,6 @@
 # youtubetranscript_net (Elixir)
 
-Elixir client for the [YouTubeTranscript.net API](https://youtubetranscript.net/docs/api): get YouTube transcripts with timestamps, download them as TXT, SRT or VTT, and transcribe whole playlists and channels. No runtime dependencies (`:httpc` and the built-in `JSON`), Elixir 1.18+.
+Elixir client for the [YouTubeTranscript.net API](https://youtubetranscript.net/api): get YouTube transcripts with timestamps, download them as TXT, SRT or VTT, and transcribe whole playlists and channels. No runtime dependencies (`:httpc` and the built-in `JSON`), Elixir 1.18+.
 
 ## Install
 

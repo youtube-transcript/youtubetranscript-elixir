@@ -1,6 +1,6 @@
 defmodule YouTubeTranscriptNet do
   @moduledoc """
-  Elixir client for the [YouTubeTranscript.net API](https://youtubetranscript.net/docs/api).
+  Elixir client for the [YouTubeTranscript.net API](https://youtubetranscript.net/api).
 
       {:ok, client} = YouTubeTranscriptNet.new()   # reads YTT_API_KEY
       {:ok, result} = YouTubeTranscriptNet.Transcripts.get(client, "https://www.youtube.com/watch?v=jNQXAC9IVRw")

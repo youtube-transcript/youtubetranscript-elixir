@@ -1,7 +1,7 @@
 defmodule YouTubeTranscriptNet.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.1.1"
   @source_url "https://github.com/youtube-transcript/youtubetranscript-elixir"
 
   def project do
@@ -18,7 +18,7 @@ defmodule YouTubeTranscriptNet.MixProject do
       docs: docs(),
       name: "youtubetranscript_net",
       source_url: @source_url,
-      homepage_url: "https://youtubetranscript.net/docs/api"
+      homepage_url: "https://youtubetranscript.net/api"
     ]
   end
 
@@ -35,7 +35,7 @@ defmodule YouTubeTranscriptNet.MixProject do
       licenses: ["MIT"],
       links: %{
         "GitHub" => @source_url,
-        "API docs" => "https://youtubetranscript.net/docs/api"
+        "API docs" => "https://youtubetranscript.net/api"
       },
       files: ~w(lib mix.exs README.md LICENSE .formatter.exs)
     ]
