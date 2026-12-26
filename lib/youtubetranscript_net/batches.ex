@@ -1,7 +1,7 @@
 defmodule YouTubeTranscriptNet.Batches do
   @moduledoc """
-  Bulk transcription of many videos, a playlist or a channel. Available once the account
-  has bought a credit pack.
+  Bulk transcription of many videos, a playlist or a channel. Available with a
+  subscription or any credit pack.
   """
 
   alias YouTubeTranscriptNet.{Client, Error, HTTP}

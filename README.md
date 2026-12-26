@@ -83,7 +83,7 @@ File.write!("transcripts.zip", zip)
 | `retry(client, batch_id)` | `%{"batch", "retried", "credits"}` |
 | `delete(client, batch_id)` | `%{"removed" => true}` |
 
-Batches are available once your account has bought a credit pack.
+Batches are available with a subscription or any credit pack.
 
 ### `YouTubeTranscriptNet.Account`
 
